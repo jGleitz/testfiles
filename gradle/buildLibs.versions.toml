@@ -2,7 +2,7 @@
 dokka = "2.3.0"
 
 [plugins]
-develocity = "com.gradle.develocity:4.6.1"
+develocity = "com.gradle.develocity:4.6.2"
 dokka = { id = "org.jetbrains.dokka", version.ref = "dokka" }
 dokka-javadoc = { id = "org.jetbrains.dokka-javadoc", version.ref = "dokka" }
 kotlin-jvm = "org.jetbrains.kotlin.jvm:2.5.0"
